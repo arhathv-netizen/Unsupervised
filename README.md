@@ -29,3 +29,14 @@ Grouping movies into nested, hierarchical clusters using **Agglomerative Cluster
 
 ---
 
+## 🚀 Getting Started
+```bash
+# Clone the repository
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+cd your-repo-name
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Launch Jupyter Notebook
+jupyter notebook
