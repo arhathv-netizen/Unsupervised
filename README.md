@@ -1,4 +1,4 @@
-# Movie Clustering Analysis (Hierarchical vs. K-Means)
+# 1. Movie Clustering Analysis (Hierarchical vs. K-Means)
 
 An unsupervised machine learning notebook that performs hierarchical agglomerative clustering and K-Means clustering on a movie dataset using `Rating` and `Popularity_Score`.
 
@@ -40,12 +40,12 @@ The notebook reads `movie_clustering_dataset.csv` from Google Drive at `/content
 
 * **Google Colab & Drive Path:** Update the `pd.read_csv(...)` path if running locally or if your Drive directory uses the standard spelling `Agglomerative clustering`.
 * **Randomness & Reproducibility:** `np.random.seed(42)` and `KMeans(..., random_state=42, n_init=10)` are configured for reproducible K-Means initialization.
+----
+----
+----
+----
 
-
-
-
-
-# Dry Bean Association Rule Mining (Apriori)
+# 2. Dry Bean Association Rule Mining (Apriori)
 
 A Python notebook that applies association rule mining using the Apriori algorithm (`apyori`) to the Dry Bean dataset (`13,611` records and `17` columns) after discretizing selected numerical attributes into quantile bins.
 
